@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Деньочок: щоденник малюка</title>
+<link rel="stylesheet" href="style.css">
+<script>
+(function () {
+  var q = new URLSearchParams(location.search);
+  var src = (q.get('b') || q.get('src') || 'blogger').replace(/[^A-Za-z0-9_]/g, '').slice(0, 40) || 'blogger';
+  var camp = (q.get('c') || 'bloggers').replace(/[^A-Za-z0-9_]/g, '').slice(0, 40) || 'bloggers';
+  var ref = encodeURIComponent('utm_source=' + src + '&utm_medium=blogger&utm_campaign=' + camp);
+  var play = 'https://play.google.com/store/apps/details?id=com.romanshtykalo.dennychok&referrer=' + ref;
+  var ios = 'https://apps.apple.com/app/id6823211164?ct=' + src + '&mt=8';
+  window.__links = { play: play, ios: ios };
+  var ua = navigator.userAgent || '';
+  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if (isIOS) location.replace(ios);
+  else if (/Android/i.test(ua)) location.replace(play);
+})();
+</script>
+</head>
+<body>
+<h1>Деньочок: щоденник малюка</h1>
+<p>Оберіть свій магазин застосунків:</p>
+<p><a id="ios" href="https://apps.apple.com/app/id6823211164">App Store (iPhone)</a></p>
+<p><a id="play" href="https://play.google.com/store/apps/details?id=com.romanshtykalo.dennychok">Google Play (Android)</a></p>
+<script>
+document.getElementById('ios').href = window.__links.ios;
+document.getElementById('play').href = window.__links.play;
+</script>
+</body>
+</html>
