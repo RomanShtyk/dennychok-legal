@@ -39,9 +39,22 @@
 .hist li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-top:1px solid #ecebf7;font-size:16px}
 .hist li span{color:var(--soft)}.tm .clr{min-height:44px;margin-top:10px;font-size:15px;padding:6px 14px}
 .tm .nt{font-size:14px;margin:14px 0 0;color:var(--soft);max-width:none}
+
+/* nap calculator, inside a .tm card */
+.nap h2{font-size:26px;margin-bottom:18px}
+.nap label{display:block;font-weight:800;font-size:16px;margin:14px 0 6px}
+.nap select,.nap input{font:inherit;font-size:18px;color:var(--ink);background:#fff;border:2px solid #8a8daf;border-radius:16px;min-height:54px;padding:10px 14px;width:100%;min-width:0}
+.nap select{appearance:none;-webkit-appearance:none;padding-right:44px;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2325294a' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/20px}
+.nap input{-webkit-appearance:none;appearance:none;text-align:left}
+.wk{display:grid;grid-template-columns:1fr auto;gap:12px}
+.res{background:#ffeadf;border-radius:24px;padding:20px 16px;margin-top:20px;text-align:center;min-height:146px;display:grid;align-content:center;gap:8px}
+.tm .res p{margin:0;max-width:none;color:var(--ink);font-size:17px;line-height:1.4}.tm .res [hidden]{display:none}
+.tm .res #nh{font-weight:800}.tm .res .tot{font-size:clamp(32px,9vw,44px);line-height:1.1;white-space:nowrap}
+.tb{overflow-x:auto;margin-top:22px;max-width:46em}.tb table{border-collapse:collapse;width:100%;font-size:18px;text-align:left}
+.tb th,.tb td{padding:13px 14px 13px 0;border-bottom:2px solid #ecdfca}.tb thead th{color:var(--soft);font-size:16px}
 @media(max-width:940px){
  .sg,.row,.row:nth-of-type(even){grid-template-columns:1fr;gap:36px}.row:nth-of-type(even)>.phone{order:0}
  .row>.phone{width:min(270px,72vw);margin-inline:auto}.sg{padding-top:16px}
  .sub main{padding-block:60px 68px;gap:68px}.sh{padding-bottom:52px}
 }
-@media(max-width:480px){.tm{padding:22px 18px;border-radius:26px}.tm .tot{font-size:60px}.lang{padding:11px 14px;font-size:15px}}
+@media(max-width:480px){.tm{padding:22px 18px;border-radius:26px}.tm .tot{font-size:60px}.lang{padding:11px 14px;font-size:15px}.tb table{font-size:16px}}
